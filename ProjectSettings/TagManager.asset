@@ -19,8 +19,8 @@ TagManager:
   - DiscCollider
   - DestructibleTrigger
   - DestructibleCollider
-  - 
-  - 
+  - EnemyHitTrigger
+  - EnemyCollider
   - 
   - 
   - 
