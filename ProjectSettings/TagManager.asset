@@ -12,15 +12,15 @@ TagManager:
   - 
   - Water
   - UI
+  - PlayerHurt
+  - PlayerHit
+  - EnemyHurt
+  - EnemyHit
+  - PlayerPhysics
+  - EnemyPhysics
+  - EnvironmentPhysics
   - 
   - 
-  - PlayerCollider
-  - GrabCollider
-  - DiscCollider
-  - DestructibleTrigger
-  - DestructibleCollider
-  - EnemyHitTrigger
-  - EnemyCollider
   - 
   - 
   - 
