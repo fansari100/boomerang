@@ -16,9 +16,9 @@ TagManager:
   - PlayerHit
   - EnemyHurt
   - EnemyHit
-  - PlayerPhysics
-  - EnemyPhysics
-  - EnvironmentPhysics
+  - DiscAction
+  - Entity
+  - Environment
   - 
   - 
   - 

@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6519077751675639042}
   - component: {fileID: 6394941657514402675}
-  m_Layer: 10
+  m_Layer: 11
   m_Name: DiscCollider
   m_TagString: Disc
   m_Icon: {fileID: 0}
@@ -60,7 +60,7 @@ GameObject:
   - component: {fileID: 2011148062893301706}
   - component: {fileID: 3212603184188301282}
   - component: {fileID: 2856750013465902161}
-  m_Layer: 9
+  m_Layer: 10
   m_Name: Disc
   m_TagString: Disc
   m_Icon: {fileID: 0}
