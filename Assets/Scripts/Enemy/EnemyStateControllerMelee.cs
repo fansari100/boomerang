@@ -7,21 +7,19 @@ namespace Enemy
     /// </summary>
     public class EnemyStateControllerMelee : EnemyStateController
     {
-        [SerializeField] private EnemyMovementController MovementController;
-        [SerializeField] private EnemyStats Stats;
         [SerializeField] private GameObject Player;
 
         protected override void OnStateUpdateIdle()
         {
             float distance = (Player.transform.position - transform.position).magnitude;
-            if (distance <= Stats.AttackRadius)
+            if (distance <= Components.Stats.AttackRadius)
             {
-                MovementController.Destination = Player.transform.position;
+                Components.MovementController.Destination = Player.transform.position;
                 CurrentState = EnemyStateController.State.Attack;
             }
-            else if (distance <= Stats.MoveRadius)
+            else if (distance <= Components.Stats.MoveRadius)
             {
-                MovementController.Destination = Player.transform.position;
+                Components.MovementController.Destination = Player.transform.position;
                 CurrentState = EnemyStateController.State.Move;
             }
         }
@@ -29,15 +27,15 @@ namespace Enemy
         protected override void OnStateUpdateMove()
         {
             float distance = (Player.transform.position - transform.position).magnitude;
-            if (distance <= Stats.AttackRadius)
+            if (distance <= Components.Stats.AttackRadius)
             {
-                MovementController.Destination = Player.transform.position;
+                Components.MovementController.Destination = Player.transform.position;
                 CurrentState = EnemyStateController.State.Attack;
             }
-            else if (distance <= Stats.MoveRadius)
+            else if (distance <= Components.Stats.MoveRadius)
             {
-                MovementController.Destination = Player.transform.position;
-                MovementController.Move();
+                Components.MovementController.Destination = Player.transform.position;
+                Components.MovementController.Move();
             }
             else
             {

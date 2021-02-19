@@ -1,8 +1,6 @@
-using UnityEngine;
-
 namespace Enemy
 {
-    public class EnemyStats : MonoBehaviour
+    public class EnemyStats : EnemyComponent
     {
         public float Health;
         public float MoveSpeed;

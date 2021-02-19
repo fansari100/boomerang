@@ -2,14 +2,13 @@ using UnityEngine;
 
 namespace Enemy
 {
-    public class EnemyRenderer : MonoBehaviour
+    public class EnemyRenderer : EnemyComponent
     {
-        [SerializeField] private EnemyMovementController MovementController;
         [SerializeField] private Animator Animator;
 
         void Update()
         {
-            SetAnimationDirection(MovementController.Destination - transform.position);
+            SetAnimationDirection(Components.MovementController.Destination - transform.position);
         }
 
         private void SetAnimationDirection(Vector3 direction)

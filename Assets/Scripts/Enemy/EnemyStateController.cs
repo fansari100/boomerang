@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace Enemy
 {
-    public class EnemyStateController : MonoBehaviour
+    public class EnemyStateController : EnemyComponent
     {
         [SerializeField] private Animator Animator;
 
@@ -35,7 +35,7 @@ namespace Enemy
         /// Gets/Sets the enemy's current EnemyState.State.
         /// </summary>
         /// <value></value>
-        protected State CurrentState {get; set;}
+        public State CurrentState {get; set;}
 
         /// <summary>
         /// Handles the update logic during the Move state.

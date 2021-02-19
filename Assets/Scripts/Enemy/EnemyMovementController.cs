@@ -2,10 +2,9 @@ using UnityEngine;
 
 namespace Enemy
 {
-    public class EnemyMovementController : MonoBehaviour
+    public class EnemyMovementController : EnemyComponent
     {
         [SerializeField] private Rigidbody2D Rigidbody;
-        [SerializeField] private EnemyStats Stats;
 
         /// <summary>
         /// Gets/Sets the enemy's current target.
@@ -19,7 +18,7 @@ namespace Enemy
         public void Move()
         {
             Vector3 direction = (Destination - transform.position).normalized;
-            Vector3 newPosition = Vector3.MoveTowards(transform.position, Destination, Stats.MoveSpeed * Time.deltaTime);
+            Vector3 newPosition = Vector3.MoveTowards(transform.position, Destination, Components.Stats.MoveSpeed * Time.deltaTime);
             Rigidbody.MovePosition(newPosition);
         }
 

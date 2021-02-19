@@ -7,7 +7,7 @@ namespace Enemy
     /// </summary>
     public class EnemyStateMachineBehavior : StateMachineBehaviour
     {
-        EnemyStateController State;
+        EnemyStateController StateController;
         
         /// <summary>
         /// Called on the first Update frame when a state machine evaluate this state.
@@ -17,7 +17,7 @@ namespace Enemy
         /// <param name="layerIndex">The animator state layer.</param>
         override public void OnStateEnter(Animator animator, AnimatorStateInfo stateInfo, int layerIndex)
         {
-            State = animator.GetComponent<EnemyStateController>();
+            StateController = animator.GetComponent<EnemyStateController>();
         }
 
         /// <summary>
@@ -36,7 +36,7 @@ namespace Enemy
         /// <param name="layerIndex">The animator state layer.</param>
         override public void OnStateUpdate(Animator animator, AnimatorStateInfo stateInfo, int layerIndex)
         {
-            State.OnStateUpdate();
+            StateController.OnStateUpdate();
         }
     }
 }
