@@ -6,7 +6,16 @@ namespace Enemy
     {
         private void OnTriggerEnter2D(Collider2D collider)
         {
-            Components.StateController.CurrentState = EnemyStateController.State.Death;
+            Components.Stats.Health -= 50f;
+            if (Components.Stats.Health == 0f)
+            {
+                Components.StateController.CurrentState = EnemyStateController.State.Death;
+            }
+        }
+
+        private void Die()
+        {
+            Destroy(gameObject);
         }
     }
 }

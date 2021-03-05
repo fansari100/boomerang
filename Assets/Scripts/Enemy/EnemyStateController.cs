@@ -88,6 +88,9 @@ namespace Enemy
                 case EnemyStateController.State.Attack:
                     OnStateUpdate = OnStateUpdateAttack;
                     break;
+                case EnemyStateController.State.Death:
+                    OnStateUpdate = OnStateUpdateDeath;
+                    break;
             }
         }
 
